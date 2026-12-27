@@ -1,0 +1,9 @@
+numpy
+opencv-python-headless
+skia-python
+mapbox-earcut
+scipy
+soundfile
+pyloudnorm
+mido
+fonttools
