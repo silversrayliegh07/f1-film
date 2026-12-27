@@ -1,0 +1,37 @@
+# downloaded by setup.sh
+/fonts/
+/f1-circuits/
+
+# built or rendered
+/out/
+/data/replay.png
+/data/script_timed.txt
+/data/season_check.txt
+*.so
+__pycache__/
+*.pyc
+*.log
+
+# media: never upload
+/sfx/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.mp4
+*.mov
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.zip
+
+# secrets and personal files
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+.venv/
+.DS_Store
+Thumbs.db
